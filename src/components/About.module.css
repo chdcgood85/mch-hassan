@@ -1,0 +1,17 @@
+.about {
+  padding-top: 2rem;
+}
+
+.body {
+  max-width: 46rem;
+  color: var(--text-muted);
+  font-size: 1.12rem;
+  margin-bottom: 1.25rem;
+}
+
+.summary {
+  max-width: 46rem;
+  color: var(--text);
+  font-size: 1.02rem;
+  opacity: 0.92;
+}
